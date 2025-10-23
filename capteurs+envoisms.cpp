@@ -145,9 +145,9 @@ void tempcallback(int temp){
     int httpCode = http.GET();
 
     if (httpCode == 200) {
-      Serial.println("✅ SMS envoyé avec succès !");
+      Serial.println("SMS envoyé avec succès !");
     } else {
-      Serial.printf("⚠️ Erreur d'envoi, code HTTP : %d\n", httpCode);
+      Serial.printf("Erreur d'envoi, code HTTP : %d\n", httpCode);
     }
 
     http.end();
@@ -209,3 +209,4 @@ void loop() {
   }
 
 }
+
